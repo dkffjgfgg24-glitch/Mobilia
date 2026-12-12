@@ -2,12 +2,12 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "263e9ddebae0d2e69eb9880c500d231e"
+        "md5": "82960862c3ffae0463c6dfc34cf8f10c"
     },
     {
         "path": "about-us.html",
         "type": "file",
-        "md5": "d7cb695ce75f701e88189ac7b336dd21"
+        "md5": "ff78152a5ed63d938f39f1e3b23aaa71"
     },
     {
         "path": "assets",
@@ -27,12 +27,12 @@
     {
         "path": "/assets/css/main.css",
         "type": "file",
-        "md5": "6d9000775b1756a0b51a27715646d760"
+        "md5": "c72d58a3e0fce845bf14d323f8a98ac4"
     },
     {
         "path": "/assets/css/style.css",
         "type": "file",
-        "md5": "03261f84e6f84409c82c567b69aaa1be"
+        "md5": "80eb874b7cf7cbbd0c596212da9c0352"
     },
     {
         "path": "assets/dynamic",
@@ -47,12 +47,12 @@
     {
         "path": "/assets/js/scripts.js",
         "type": "file",
-        "md5": "7e7780e1d650c47f332874d0585b2989"
+        "md5": "b8e97048ce11826f0961cbf3a8c34033"
     },
     {
         "path": "/assets/js/scripts.min.js",
         "type": "file",
-        "md5": "548663b90e1600fd2c2dd54433d04b71"
+        "md5": "1ea8317abae2e05fa2a65ed7bbff7ba7"
     },
     {
         "path": "/assets/js/svg-fix.js",
@@ -62,7 +62,7 @@
     {
         "path": "/assets/js/svg-map.js",
         "type": "file",
-        "md5": "f0c119fe4ab4e9bba79dea32d15e32df"
+        "md5": "c2e903290869c82a84f551863938ab08"
     },
     {
         "path": "assets/svg",
@@ -72,7 +72,7 @@
     {
         "path": "/assets/svg/svg-map.svg",
         "type": "file",
-        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+        "md5": "b65672300ad7356875750945932de40b"
     },
     {
         "path": "authors",
@@ -87,7 +87,7 @@
     {
         "path": "/authors/grace-r-whitehead/index.html",
         "type": "file",
-        "md5": "051e76b71c43a68930657c2aeb72b995"
+        "md5": "f3c035e809ba524ce9fb07520322bef5"
     },
     {
         "path": "authors/grace-r-whitehead/page",
@@ -102,7 +102,7 @@
     {
         "path": "/authors/grace-r-whitehead/page/2/index.html",
         "type": "file",
-        "md5": "094c72dab2bf3331c9747c152ef81512"
+        "md5": "21ffe2f70b36ed1741158477efa430fb"
     },
     {
         "path": "authors/grace-r-whitehead/page/3",
@@ -112,87 +112,107 @@
     {
         "path": "/authors/grace-r-whitehead/page/3/index.html",
         "type": "file",
-        "md5": "d8fc40e8effa9551899d9ec5415ac07e"
+        "md5": "b9e36caafa595cecee0ea6eed29f5cd0"
+    },
+    {
+        "path": "authors/grace-r-whitehead/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/grace-r-whitehead/page/4/index.html",
+        "type": "file",
+        "md5": "6f0cc228f6bbf259ecb6afe6c4c12000"
     },
     {
         "path": "contact-us.html",
         "type": "file",
-        "md5": "dceb254519af5f5c522b69cd480c92c0"
+        "md5": "11b5281c954c30c7644f37c34a66270e"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "8210839436b1aa1a963a5487c6847dfb"
+        "md5": "74195ff15d0937af5fcde810181d4457"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "fd5449dff5abedd83765aaeae08a18c1"
+        "md5": "53e1cc1b932c39a1369947da16f1e95d"
     },
     {
         "path": "how-to-choose-a-stylish-and-comfortable-bed-frame-for-your-bedroom.html",
         "type": "file",
-        "md5": "98caceb5cf8558722f2c798ed22942c7"
+        "md5": "3969a8f2e85e6a4bf2fdcd54316edcd8"
     },
     {
         "path": "how-to-choose-comfortable-and-stylish-dining-chairs-for-your-home.html",
         "type": "file",
-        "md5": "6ec6d4cd230908358aeb3c69cf1aa0d2"
+        "md5": "ccf150e73d3cd2bca8e7d0f3418b0f91"
     },
     {
         "path": "how-to-choose-stylish-and-comfortable-sofas-for-a-modern-home.html",
         "type": "file",
-        "md5": "4ebdf23fee15a618fe9d35bf52bf988f"
+        "md5": "54ed706fcf2657c4feee884c13a1d5d6"
     },
     {
         "path": "how-to-choose-the-perfect-accent-chair-for-your-living-room.html",
         "type": "file",
-        "md5": "f6ac607fa2b9179bf48fd111282145bd"
+        "md5": "ac438f95b946c07209dd49375883ebb8"
     },
     {
         "path": "how-to-choose-the-perfect-bookcase-for-your-home.html",
         "type": "file",
-        "md5": "efd87d8a1a391dadac643eb947515b50"
+        "md5": "b7eaabf6989fa60f222af935008fa131"
     },
     {
         "path": "how-to-choose-the-perfect-bunk-bed-for-a-kids-bedroom.html",
         "type": "file",
-        "md5": "50e88575c90d9a9b8dccf25f6336b574"
+        "md5": "a0da22ab79637fd51c299ed76d0ae1e6"
     },
     {
         "path": "how-to-choose-the-perfect-dining-table-for-a-modern-home.html",
         "type": "file",
-        "md5": "c6e5c4654678d6551f7afbae53164116"
+        "md5": "c1e8a8863f50830c8af9beed32a096dd"
     },
     {
         "path": "how-to-choose-the-perfect-dining-table-set-for-your-home.html",
         "type": "file",
-        "md5": "99e44b8bfc4fba2a93e6c08a050095b6"
+        "md5": "679311653b319c1c023fae7343bc365e"
     },
     {
         "path": "how-to-choose-the-perfect-media-console-for-a-modern-living-room.html",
         "type": "file",
-        "md5": "b4d7502c6f279e49113bb7f62ef96454"
+        "md5": "6581d69d914125e194a8be336548b9e7"
     },
     {
         "path": "how-to-choose-the-perfect-modular-sectional-for-your-home.html",
         "type": "file",
-        "md5": "5b2064e274701bbfd35ee18107ee418a"
+        "md5": "88046e2422dd97b3a693f088bc4cb83d"
     },
     {
         "path": "how-to-choose-the-perfect-wardrobe-for-an-organized-bedroom.html",
         "type": "file",
-        "md5": "f8b7b03890e9895de3861f6308896a62"
+        "md5": "79baecf0890710dae4c148f47e2c71aa"
     },
     {
         "path": "how-to-choose-the-perfect-wooden-bed-for-a-comfortable-bedroom.html",
         "type": "file",
-        "md5": "5080c43e4ff5bf5b8dd5c35c1c5da0bb"
+        "md5": "729fb339e15388f7a8e80d271af11e82"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "35cad2ab9385e963eab4cd56e5ea74c3"
+        "md5": "c436b481e148224ff09053adcd99623c"
+    },
+    {
+        "path": "l-shaped-modular-sectionals-flexible-seating-for-modern-living-spaces.html",
+        "type": "file",
+        "md5": "79467d5d8e9194b2a95e89d5650d2972"
+    },
+    {
+        "path": "l-shaped-modular-sectionals-stylish-and-adaptable-seating-for-every-home.html",
+        "type": "file",
+        "md5": "8ff4ba586cad4f2cac5e15a76c5a16cf"
     },
     {
         "path": "media",
@@ -295,6 +315,266 @@
         "md5": "fa626af25c2898a721534d388363b8fb"
     },
     {
+        "path": "media/posts/16",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-12T234741.593.webp",
+        "type": "file",
+        "md5": "19d47219147ca1cedddf8ccbe4397a2f"
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-12T234748.514.webp",
+        "type": "file",
+        "md5": "06748b5db3de28455e073e0cb14d420e"
+    },
+    {
+        "path": "media/posts/16/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234741.593-md.webp",
+        "type": "file",
+        "md5": "aac707558079f2d98f8108df1a113f1b"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234741.593-sm.webp",
+        "type": "file",
+        "md5": "aac707558079f2d98f8108df1a113f1b"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234741.593-xs.webp",
+        "type": "file",
+        "md5": "a1f22428455f91e2dab45603d16f12ab"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-2xl.webp",
+        "type": "file",
+        "md5": "4677c67629b73a72626e9d9980257b48"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-lg.webp",
+        "type": "file",
+        "md5": "4677c67629b73a72626e9d9980257b48"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-md.webp",
+        "type": "file",
+        "md5": "4677c67629b73a72626e9d9980257b48"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-sm.webp",
+        "type": "file",
+        "md5": "4677c67629b73a72626e9d9980257b48"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-xl.webp",
+        "type": "file",
+        "md5": "4677c67629b73a72626e9d9980257b48"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-12T234748.514-xs.webp",
+        "type": "file",
+        "md5": "fe73642ed52fcb8941d888535103c03b"
+    },
+    {
+        "path": "media/posts/17",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-12T234729.920.webp",
+        "type": "file",
+        "md5": "f39d3246882018282f2732b0219cf715"
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-12T234735.745.webp",
+        "type": "file",
+        "md5": "60097bcf6a0cb7d33d63f5d502772356"
+    },
+    {
+        "path": "media/posts/17/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234729.920-md.webp",
+        "type": "file",
+        "md5": "8c250128bf596fcd8d9e8adb1163bd10"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234729.920-sm.webp",
+        "type": "file",
+        "md5": "8c250128bf596fcd8d9e8adb1163bd10"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234729.920-xs.webp",
+        "type": "file",
+        "md5": "8c250128bf596fcd8d9e8adb1163bd10"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-2xl.webp",
+        "type": "file",
+        "md5": "a898e95d400212736252168faaa5ae8f"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-lg.webp",
+        "type": "file",
+        "md5": "a898e95d400212736252168faaa5ae8f"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-md.webp",
+        "type": "file",
+        "md5": "a898e95d400212736252168faaa5ae8f"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-sm.webp",
+        "type": "file",
+        "md5": "a898e95d400212736252168faaa5ae8f"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-xl.webp",
+        "type": "file",
+        "md5": "a898e95d400212736252168faaa5ae8f"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-12T234735.745-xs.webp",
+        "type": "file",
+        "md5": "266d22f7495cf5b32041a988757607fb"
+    },
+    {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-12T235416.387.webp",
+        "type": "file",
+        "md5": "e02446bdf1f8ec5ef65b8257c819ec40"
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-12T235424.642.webp",
+        "type": "file",
+        "md5": "712b2894989f2229170af3220210390e"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-2xl.webp",
+        "type": "file",
+        "md5": "5894e8120a64ee2f065d0ac56a4f4d25"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-lg.webp",
+        "type": "file",
+        "md5": "5894e8120a64ee2f065d0ac56a4f4d25"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-md.webp",
+        "type": "file",
+        "md5": "5894e8120a64ee2f065d0ac56a4f4d25"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-sm.webp",
+        "type": "file",
+        "md5": "5894e8120a64ee2f065d0ac56a4f4d25"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-xl.webp",
+        "type": "file",
+        "md5": "5894e8120a64ee2f065d0ac56a4f4d25"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235416.387-xs.webp",
+        "type": "file",
+        "md5": "21e894b82c4e26642bcadc210385ecba"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235424.642-md.webp",
+        "type": "file",
+        "md5": "9470a9a41da120303c82c399199c48af"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235424.642-sm.webp",
+        "type": "file",
+        "md5": "9470a9a41da120303c82c399199c48af"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-12T235424.642-xs.webp",
+        "type": "file",
+        "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
+    },
+    {
+        "path": "media/posts/19",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-12T235407.866.webp",
+        "type": "file",
+        "md5": "86838e30bc32750e2ab1922d1157b389"
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-12T235412.108.webp",
+        "type": "file",
+        "md5": "8218b0b1e2e11c58d909f25ef581b68a"
+    },
+    {
+        "path": "media/posts/19/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235407.866-md.webp",
+        "type": "file",
+        "md5": "2f74b60664f802a609ec09639f131a73"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235407.866-sm.webp",
+        "type": "file",
+        "md5": "2f74b60664f802a609ec09639f131a73"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235407.866-xs.webp",
+        "type": "file",
+        "md5": "f9a1d6aa7555ff1c349c448ee6a66f9b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-2xl.webp",
+        "type": "file",
+        "md5": "fc16247f4942e04c7af1a52a8043ed75"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-lg.webp",
+        "type": "file",
+        "md5": "fc16247f4942e04c7af1a52a8043ed75"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-md.webp",
+        "type": "file",
+        "md5": "fc16247f4942e04c7af1a52a8043ed75"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-sm.webp",
+        "type": "file",
+        "md5": "fc16247f4942e04c7af1a52a8043ed75"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-xl.webp",
+        "type": "file",
+        "md5": "fc16247f4942e04c7af1a52a8043ed75"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-12T235412.108-xs.webp",
+        "type": "file",
+        "md5": "e48be550cb6f39d54957578767a87816"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -332,27 +612,27 @@
     {
         "path": "/media/posts/5/responsive/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg-lg.webp",
         "type": "file",
-        "md5": "325b656796670c28a2e75831e47bbcab"
+        "md5": "bb3068481248f942a6b78a207e18da36"
     },
     {
         "path": "/media/posts/5/responsive/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg-md.webp",
         "type": "file",
-        "md5": "bb3068481248f942a6b78a207e18da36"
+        "md5": "5fe10806273580f71b233e82daa94ac1"
     },
     {
         "path": "/media/posts/5/responsive/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg-sm.webp",
         "type": "file",
-        "md5": "5fe10806273580f71b233e82daa94ac1"
+        "md5": "8ae51a2f8e629277281b23dc176be7f2"
     },
     {
         "path": "/media/posts/5/responsive/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg-xl.webp",
         "type": "file",
-        "md5": "325b656796670c28a2e75831e47bbcab"
+        "md5": "f39f1c8e53bf191afb299da9e94f01ef"
     },
     {
         "path": "/media/posts/5/responsive/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg-xs.webp",
         "type": "file",
-        "md5": "094e1f1d30bdb16acfe804c656d32cbd"
+        "md5": "963c8fce23f10943b025898e94dfe8d5"
     },
     {
         "path": "/media/posts/5/ultra-realistic-interior-photograph-of-a_4e3y6HkcRb6U152wKpZ7UQ_o9bQH5wERnWNd4lrqvOMqg.webp",
@@ -380,16 +660,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-2xl.jpg",
-        "type": "file",
-        "md5": "ef1f019836e5f32a31254562356c9e30"
-    },
-    {
-        "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-lg.jpg",
-        "type": "file",
-        "md5": "ef1f019836e5f32a31254562356c9e30"
-    },
-    {
         "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-md.jpg",
         "type": "file",
         "md5": "ef1f019836e5f32a31254562356c9e30"
@@ -397,17 +667,12 @@
     {
         "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-sm.jpg",
         "type": "file",
-        "md5": "ef1f019836e5f32a31254562356c9e30"
-    },
-    {
-        "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-xl.jpg",
-        "type": "file",
-        "md5": "ef1f019836e5f32a31254562356c9e30"
+        "md5": "a7abe1c9aacd643d7573d2feb91cb845"
     },
     {
         "path": "/media/posts/6/responsive/12da155880d181448743986f694bb490-xs.jpg",
         "type": "file",
-        "md5": "550ddc1321d2d8e9716f08d1343591be"
+        "md5": "3d9f1139824144caa83301792be74435"
     },
     {
         "path": "media/posts/7",
@@ -472,17 +737,17 @@
     {
         "path": "/media/website/responsive/shaar-brym-lyfynG-llthth-llmny-lg.png",
         "type": "file",
-        "md5": "f6f9e49e5bfcc643062ab847bfbed0ad"
+        "md5": "0b8f06e316b57cd90d0a8aebac99c895"
     },
     {
         "path": "/media/website/responsive/shaar-brym-lyfynG-llthth-llmny-md.png",
         "type": "file",
-        "md5": "0b8f06e316b57cd90d0a8aebac99c895"
+        "md5": "66df1caff87811def581574b8c7ad916"
     },
     {
         "path": "/media/website/responsive/shaar-brym-lyfynG-llthth-llmny-sm.png",
         "type": "file",
-        "md5": "66df1caff87811def581574b8c7ad916"
+        "md5": "046a07055053281c2a5aca0bbc6c6a62"
     },
     {
         "path": "/media/website/responsive/shaar-brym-lyfynG-llthth-llmny-xl.png",
@@ -492,12 +757,22 @@
     {
         "path": "/media/website/responsive/shaar-brym-lyfynG-llthth-llmny-xs.png",
         "type": "file",
-        "md5": "50b5bb150acc7e15301eb2facaeea2ac"
+        "md5": "584eb18d5aa3660fbee76b8c48baf30f"
     },
     {
         "path": "/media/website/shaar-brym-lyfynG-llthth-llmny.png",
         "type": "file",
         "md5": "050be6cffdfc25f81260d0c7de180669"
+    },
+    {
+        "path": "modern-velvet-living-room-sofas-elegant-comfort-for-contemporary-homes.html",
+        "type": "file",
+        "md5": "f2ba401ee627f8aefe85945031881913"
+    },
+    {
+        "path": "modern-velvet-living-room-sofas-transforming-your-space-with-style-and-comfort.html",
+        "type": "file",
+        "md5": "5391dc1619eabbe935cfd6f50363be25"
     },
     {
         "path": "page",
@@ -512,7 +787,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "af7b17067c8fd466fa15eda1856ac22a"
+        "md5": "f7066a080b1506014c845df0f7609114"
     },
     {
         "path": "page/3",
@@ -522,12 +797,22 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "d1089e85253aa6b4c054dfa1adc77f41"
+        "md5": "a323654bcf3b9402b62aaaa6388c195e"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "230a32aa07077dd7d289a52200c464a7"
     },
     {
         "path": "privacy-policy.html",
         "type": "file",
-        "md5": "601e36175310c325a83dfb3c890a0dab"
+        "md5": "65a48ca5adb08e2bc93b698ef26d1be8"
     },
     {
         "path": "robots.txt",
@@ -537,7 +822,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "e20861b794c1485290cc91fbd3b51f39"
+        "md5": "845c4718e314bf9d3dd6bbd4b891e546"
     },
     {
         "path": "sitemap.xsl",
@@ -557,7 +842,7 @@
     {
         "path": "/tags/accent-club-chairs/index.html",
         "type": "file",
-        "md5": "eb21acc4d53f25bdfcd5fa6e99365e33"
+        "md5": "81781aa72ef36cb07cfdfcbb2ffd1092"
     },
     {
         "path": "tags/bedroom-wardrobe-closets",
@@ -567,7 +852,7 @@
     {
         "path": "/tags/bedroom-wardrobe-closets/index.html",
         "type": "file",
-        "md5": "28aaf46e4f17c77c78ebb6f3fb6af026"
+        "md5": "d0a6b952f441a3ef87d4e6087ad81209"
     },
     {
         "path": "tags/children-bunk-beds",
@@ -577,7 +862,7 @@
     {
         "path": "/tags/children-bunk-beds/index.html",
         "type": "file",
-        "md5": "0ad566790c68804b5ab6a23f73894547"
+        "md5": "e10399eb5d8941815f2e04967aa8266b"
     },
     {
         "path": "tags/dining-room-furniture",
@@ -587,7 +872,7 @@
     {
         "path": "/tags/dining-room-furniture/index.html",
         "type": "file",
-        "md5": "81a7d8087348d2472ca0bc248f675d11"
+        "md5": "bdb47ffc56bc4ce4ef8ad90904931459"
     },
     {
         "path": "tags/extendable-dining-table-sets",
@@ -597,7 +882,7 @@
     {
         "path": "/tags/extendable-dining-table-sets/index.html",
         "type": "file",
-        "md5": "042e015ba72ca904dd0c262ff6386dde"
+        "md5": "a61e6ce300a022704601558cd5a15dda"
     },
     {
         "path": "tags/glass-top-dining-tables",
@@ -607,12 +892,12 @@
     {
         "path": "/tags/glass-top-dining-tables/index.html",
         "type": "file",
-        "md5": "a8ca8a3c41b68217cf2540e2292be1fb"
+        "md5": "db505b37e1b8832a3e31101829c1edfe"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "d77e851326028c1434ef945c032f676e"
+        "md5": "ff9b66badcf8d073847d50b25acd2086"
     },
     {
         "path": "tags/l-shaped-modular-sectionals",
@@ -622,7 +907,7 @@
     {
         "path": "/tags/l-shaped-modular-sectionals/index.html",
         "type": "file",
-        "md5": "17e5ad4741efd2ea67dfa5e353c6d586"
+        "md5": "d586b761f647256cb0509235b1ef6148"
     },
     {
         "path": "tags/living-room-and-sectionals",
@@ -632,7 +917,22 @@
     {
         "path": "/tags/living-room-and-sectionals/index.html",
         "type": "file",
-        "md5": "afa524b47cde2d997ea3fb556c548bb4"
+        "md5": "86743dc69b5f8c7a438eeb8f4c96fd7f"
+    },
+    {
+        "path": "tags/living-room-and-sectionals/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "tags/living-room-and-sectionals/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/living-room-and-sectionals/page/2/index.html",
+        "type": "file",
+        "md5": "e67a32589bf37e32cf4c83a41a7a0ff3"
     },
     {
         "path": "tags/living-room-media-consoles",
@@ -642,7 +942,7 @@
     {
         "path": "/tags/living-room-media-consoles/index.html",
         "type": "file",
-        "md5": "586c0781191af628f213f4c17214fd4d"
+        "md5": "4d63be8c01cf4c204645c0deac3a8129"
     },
     {
         "path": "tags/master-and-kids-bedrooms",
@@ -652,7 +952,7 @@
     {
         "path": "/tags/master-and-kids-bedrooms/index.html",
         "type": "file",
-        "md5": "67a32f2ba32323dd9e9b59fe5d7f8bf3"
+        "md5": "29eeddad5e643085559887754a64ce20"
     },
     {
         "path": "tags/modern-velvet-living-room-sofas",
@@ -662,7 +962,7 @@
     {
         "path": "/tags/modern-velvet-living-room-sofas/index.html",
         "type": "file",
-        "md5": "3b1ef787c0008cf83196517f132af5c9"
+        "md5": "d2bb18daa988eb9b9347b1a64bec88fe"
     },
     {
         "path": "tags/solid-wood-master-beds",
@@ -672,7 +972,7 @@
     {
         "path": "/tags/solid-wood-master-beds/index.html",
         "type": "file",
-        "md5": "c17ef50e9e831e40a6fdb20096db3262"
+        "md5": "89a9d41002eb13fec1258c57bbe69f21"
     },
     {
         "path": "tags/storage-and-media-units",
@@ -682,7 +982,7 @@
     {
         "path": "/tags/storage-and-media-units/index.html",
         "type": "file",
-        "md5": "08cdcd7cd44ad4fbb97e1c8ee06ed5bc"
+        "md5": "24de84706b4dc33ac6a40254e5fc0a66"
     },
     {
         "path": "tags/tall-wooden-bookcases",
@@ -692,7 +992,7 @@
     {
         "path": "/tags/tall-wooden-bookcases/index.html",
         "type": "file",
-        "md5": "61367531acef1b1a07d1d530a7c77083"
+        "md5": "92ba05349bb200b315851bb66c08dc73"
     },
     {
         "path": "tags/upholstered-dining-chairs",
@@ -702,7 +1002,7 @@
     {
         "path": "/tags/upholstered-dining-chairs/index.html",
         "type": "file",
-        "md5": "2682166af3370f0407fe1fa404f4432a"
+        "md5": "13c884eb86cfbd362bb3ce0c4b7f7c08"
     },
     {
         "path": "tags/upholstered-headboard-frames",
@@ -712,6 +1012,6 @@
     {
         "path": "/tags/upholstered-headboard-frames/index.html",
         "type": "file",
-        "md5": "51c526afd58eeaff7f1496817bf9e6a1"
+        "md5": "13cc35728b22307dde1a15e72a78f49c"
     }
 ]
